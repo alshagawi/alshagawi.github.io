@@ -779,7 +779,7 @@
       if (!list.length) return;
       let names; try { names = new Intl.DisplayNames(["ar"], { type: "region" }); } catch (e) {}
       const sum = list.reduce((a, c) => a + c.count, 0);
-      $("stCountries").textContent = en(list.length); $("stCountries").nextElementSibling.textContent = plural(list.length, "country") + (arabOnly ? " عربية" : ""); $("stCountriesChip").hidden = false;
+      $("stCountries").textContent = en(list.length); $("stCountries").nextElementSibling.textContent = plural(list.length, "country") + (arabOnly ? " عربية" : ""); if (!site.hideCountryCount) $("stCountriesChip").hidden = false;
       const ul = $("stCountryList");
       list.sort((a, b) => b.count - a.count).slice(0, 6).forEach((c, i) => {
         const li = document.createElement("li");

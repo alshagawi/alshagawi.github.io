@@ -41,7 +41,8 @@
    "b01",
    "b25",
    "b16"
-  ]
+  ],
+  "hideCountryCount": true
  },
  "books": [
   {
