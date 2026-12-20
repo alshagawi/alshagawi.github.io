@@ -1,12 +1,17 @@
 {
- "updated": "2026-12-20T15:54Z",
- "total": 16,
- "last28": 16,
+ "updated": "2026-12-20T22:01Z",
+ "total": 17,
+ "last28": 17,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
    "count": 12
+  },
+  {
+   "code": "US",
+   "name": "United States",
+   "count": 2
   },
   {
    "code": "CA",
@@ -21,11 +26,6 @@
   {
    "code": "SE",
    "name": "Sweden",
-   "count": 1
-  },
-  {
-   "code": "US",
-   "name": "United States",
    "count": 1
   }
  ]
