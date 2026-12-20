@@ -4,7 +4,7 @@
   {
    "id": "PLyW4ufq-rbRtW08OaYtAGDBRRFt1C39De",
    "title": "فيديوهات لبعض الدروس والكلمات مقتبسة قصيرة جدا تصلح للنشر بالواتس آب وغيره",
-   "count": 5
+   "count": 1
   }
  ],
  "videos": [
@@ -657,19 +657,6 @@
    "lists": []
   },
   {
-   "yt": "5sYHxd4kFK4",
-   "title": "معركة غيرت مجرى التاريخ (غزوة بدر الكبرى) للشيخ أمين الشقاوي",
-   "date": "2024-12-09",
-   "dur": 212,
-   "short": false,
-   "lists": [
-    "PLyW4ufq-rbRtW08OaYtAGDBRRFt1C39De"
-   ],
-   "pos": {
-    "PLyW4ufq-rbRtW08OaYtAGDBRRFt1C39De": 0
-   }
-  },
-  {
    "yt": "gudOXknXsLA",
    "title": "تنبيه لنساء المسلمين",
    "date": "2024-12-01",
@@ -680,45 +667,6 @@
    ],
    "pos": {
     "PLyW4ufq-rbRtW08OaYtAGDBRRFt1C39De": 1
-   }
-  },
-  {
-   "yt": "gJxN2CXPoRs",
-   "title": "سبب نزول (والضحى والليل إذا سجى)",
-   "date": "2024-12-01",
-   "dur": 46,
-   "short": false,
-   "lists": [
-    "PLyW4ufq-rbRtW08OaYtAGDBRRFt1C39De"
-   ],
-   "pos": {
-    "PLyW4ufq-rbRtW08OaYtAGDBRRFt1C39De": 2
-   }
-  },
-  {
-   "yt": "UjN0B0NFbIk",
-   "title": "التساهل في كتابة الوصية للشيخ أمين الشقاوي",
-   "date": "2024-12-01",
-   "dur": 42,
-   "short": false,
-   "lists": [
-    "PLyW4ufq-rbRtW08OaYtAGDBRRFt1C39De"
-   ],
-   "pos": {
-    "PLyW4ufq-rbRtW08OaYtAGDBRRFt1C39De": 3
-   }
-  },
-  {
-   "yt": "xGR5tZ-u7Tc",
-   "title": "الوصية للشيخ أمين الشقاوي",
-   "date": "2024-12-01",
-   "dur": 53,
-   "short": false,
-   "lists": [
-    "PLyW4ufq-rbRtW08OaYtAGDBRRFt1C39De"
-   ],
-   "pos": {
-    "PLyW4ufq-rbRtW08OaYtAGDBRRFt1C39De": 4
    }
   },
   {
@@ -2210,5 +2158,5 @@
    "lists": []
   }
  ],
- "updated": "2026-12-20T07:34Z"
+ "updated": "2026-12-20T07:36Z"
 }
