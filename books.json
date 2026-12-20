@@ -42,7 +42,61 @@
    "b25",
    "b16"
   ],
-  "hideCountryCount": true
+  "hideCountryCount": true,
+  "videoLists": [
+   {
+    "id": "PLd9De-jQfvuk",
+    "title": "برنامج قطوف"
+   },
+   {
+    "id": "PLIXghMBpE6cY",
+    "title": "وقفات مع آيات القرآن الكريم"
+   },
+   {
+    "id": "PLKm7BfVQcFOQ",
+    "title": "شرح الأحاديث النبوية"
+   },
+   {
+    "id": "PLZcu1t4M49JY",
+    "title": "أسماء الله الحسنى"
+   },
+   {
+    "id": "PLWyB9qq3wwuo",
+    "title": "الإيمان واليوم الآخر"
+   },
+   {
+    "id": "PLMqRnCATp_yk",
+    "title": "الصلاة والعبادات"
+   },
+   {
+    "id": "PLCeJ6BrHSWm0",
+    "title": "مواسم الطاعات"
+   },
+   {
+    "id": "PLChJ2P18QpKA",
+    "title": "الأخلاق والآداب"
+   },
+   {
+    "id": "PLUTOV2ge6syc",
+    "title": "تزكية النفس والرقائق"
+   },
+   {
+    "id": "PLI-y3woDJ0EM",
+    "title": "السيرة النبوية وسير الصحابة"
+   },
+   {
+    "id": "PLPYaOeP1smz8",
+    "title": "الأسرة والمرأة"
+   },
+   {
+    "id": "PLyW4ufq-rbRtW08OaYtAGDBRRFt1C39De",
+    "title": "مقاطع قصيرة مختارة"
+   },
+   {
+    "id": "PLyW4ufq-rbRtWfpEpLXIz3D5QTq_7Papd",
+    "hide": true
+   }
+  ]
  },
  "books": [
   {
