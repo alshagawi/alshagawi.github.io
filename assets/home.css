@@ -937,3 +937,7 @@ body.cat-view .stats-wrap{margin-top:0}
 @media (hover:none){.cat-arr{display:none!important}}
 /* قسم الكتب لا يقل عن ارتفاع الشاشة: عند اختيار مجموعة كتبها قليلة تبقى الصفحة طويلة بما يكفي لتنزل لعنوان المجموعة نفسه، بدل أن تتوقف عند قسم المرئيات (مكتبة د. أمين الشقاوي) */
 #library{min-height:calc(100vh + 40px)}
+/* لوحة الزوار: شريط الدول يملأ عرض البطاقة كاملاً عند إخفاء عدد الدول */
+@media (min-width:821px){.home .stats-card .st-countries{grid-column:3/-1}}
+.home .stats-card .st-countries li{grid-template-columns:minmax(0,10em) 1fr 44px}
+@media (max-width:420px){.home .stats-card .st-countries li{grid-template-columns:minmax(0,8em) 1fr 36px}}
