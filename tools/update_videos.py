@@ -102,7 +102,10 @@ if KEY:
         r = api("videos", part="contentDetails,status", id=",".join(ids[i:i + 50]))
         for it in r.get("items", []):
             v = videos.get(it["id"])
-            if v is not None: v["dur"] = iso_dur(it["contentDetails"].get("duration"))
+            if v is not None:
+                v["dur"] = iso_dur(it["contentDetails"].get("duration"))
+                # المقاطع غير المدرجة أو الخاصة لا تظهر في المكتبة
+                if (it.get("status") or {}).get("privacyStatus", "public") != "public": videos.pop(it["id"], None)
 else:
     # بدون مفتاح: RSS (آخر ١٥ مقطعاً لكل قائمة) + أسماء القوائم من صفحة القناة
     NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015", "m": "http://search.yahoo.com/mrss/"}
