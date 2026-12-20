@@ -106,6 +106,7 @@ if KEY:
                 v["dur"] = iso_dur(it["contentDetails"].get("duration"))
                 # المقاطع غير المدرجة أو الخاصة لا تظهر في المكتبة
                 if (it.get("status") or {}).get("privacyStatus", "public") != "public": videos.pop(it["id"], None)
+                elif not v["dur"] and not v.get("short"): videos.pop(it["id"], None)  # بث مباشر فارغ أو مقطع لم يكتمل
 else:
     # بدون مفتاح: RSS (آخر ١٥ مقطعاً لكل قائمة) + أسماء القوائم من صفحة القناة
     NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015", "m": "http://search.yahoo.com/mrss/"}
