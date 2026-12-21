@@ -881,7 +881,7 @@ a.mv-reel{display:block;text-decoration:none}
 }
 /* v62: بطاقات الكتب موحّدة الارتفاع — العنوان يحجز ٣ أسطر دائماً (ويُقصّ بعدها)، فتتساوى الأغلفة والصفوف */
 .card{display:flex;flex-direction:column}
-.card h3{display:block;overflow:visible;min-height:calc(1.65em * 3)} /* العنوان كاملاً بلا اختصار (مكتبة د. أمين الشقاوي) */
+.card h3{display:block;overflow:visible;min-height:calc(1.65em * 3)} /* العنوان كاملاً بلا اختصار (مكتبة د. أمين بن عبدالله الشقاوي) */
 .g-site .card h3{min-height:calc(1.7em * 3)}
 @media (max-width:640px){.card h3{min-height:calc(1.6em * 3)}.g-site .card h3{min-height:calc(1.65em * 3)}}
 .card .meta{margin-top:auto}
@@ -918,11 +918,11 @@ html{scroll-padding-top:79px}
 }
 /* عرض المجموعة/التصنيف: لوحة الإحصاءات مخفية، فلا نسحب ما بعدها لأعلى (كانت البطاقة تنحشر تحت الشريط العلوي 4 بكسل على الشاشات الواسعة) */
 body.cat-view .stats-wrap{margin-top:0}
-/* ٧ مجموعات فأكثر: عمودان عريضان حتى يبقى اسم المجموعة وعدد الكتب على سطر واحد، والأخيرة الفردية بعرض كامل (مكتبة د. أمين الشقاوي) */
+/* ٧ مجموعات فأكثر: عمودان عريضان حتى يبقى اسم المجموعة وعدد الكتب على سطر واحد، والأخيرة الفردية بعرض كامل (مكتبة د. أمين بن عبدالله الشقاوي) */
 .colls[data-n="7"],.colls[data-n="8"],.colls[data-n="9"]{grid-template-columns:repeat(2,minmax(0,1fr))}
 .colls[data-n="7"]>*:last-child,.colls[data-n="9"]>*:last-child{grid-column:1/-1}
 @media (max-width:1000px){.colls[data-n="7"],.colls[data-n="8"],.colls[data-n="9"]{grid-template-columns:minmax(0,1fr)}}
-/* شريط التصنيفات: سحب يمين ويسار بالماوس واللمس + أسهم تمرير (مكتبة د. أمين الشقاوي) */
+/* شريط التصنيفات: سحب يمين ويسار بالماوس واللمس + أسهم تمرير (مكتبة د. أمين بن عبدالله الشقاوي) */
 .cats-wrap{position:relative;flex:1;min-width:0;display:flex}
 .cats-wrap>.cats{flex:1}
 .home .cats-wrap .cats{-webkit-mask-image:none;mask-image:none;scroll-behavior:smooth;cursor:grab;-webkit-user-select:none;user-select:none;touch-action:pan-x pan-y}
@@ -935,7 +935,7 @@ body.cat-view .stats-wrap{margin-top:0}
 .cat-arr.l{left:0}.cat-arr.r{right:0}
 .cats-wrap.fade-l .cat-arr.l,.cats-wrap.fade-r .cat-arr.r{display:flex}
 @media (hover:none){.cat-arr{display:none!important}}
-/* قسم الكتب لا يقل عن ارتفاع الشاشة: عند اختيار مجموعة كتبها قليلة تبقى الصفحة طويلة بما يكفي لتنزل لعنوان المجموعة نفسه، بدل أن تتوقف عند قسم المرئيات (مكتبة د. أمين الشقاوي) */
+/* قسم الكتب لا يقل عن ارتفاع الشاشة: عند اختيار مجموعة كتبها قليلة تبقى الصفحة طويلة بما يكفي لتنزل لعنوان المجموعة نفسه، بدل أن تتوقف عند قسم المرئيات (مكتبة د. أمين بن عبدالله الشقاوي) */
 #library{min-height:calc(100vh + 40px)}
 /* لوحة الزوار: شريط الدول يملأ عرض البطاقة كاملاً عند إخفاء عدد الدول */
 @media (min-width:821px){.home .stats-card .st-countries{grid-column:3/-1}}

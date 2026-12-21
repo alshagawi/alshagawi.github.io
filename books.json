@@ -3,12 +3,12 @@
   "statsArabOnly": true,
   "title": "علمٌ يُقرأ، وأثرٌ يبقى",
   "author": "مؤلفات الدكتور أمين بن عبدالله الشقاوي",
-  "subtitle": "مؤلفاته ومرئياته في مكان واحد، تُقرأ كاملةً بتقليب الصفحات كالكتاب المطبوع، من الجوال أو الحاسب.",
+  "subtitle": "مكتبة رقمية تجمع مؤلفات الدكتور أمين بن عبدالله الشقاوي ومرئياته في الدروس والخطب والأسرة والتعريف بالإسلام، للقراءة والتصفح من أي جهاز.",
   "brandTitle": "المكتبة الرقمية",
-  "brandSub": "مؤلفات د. أمين الشقاوي",
+  "brandSub": "مؤلفات د. أمين بن عبدالله الشقاوي",
   "libraryName": "مؤلفات د. أمين بن عبدالله الشقاوي",
   "authorName": "د. أمين بن عبدالله الشقاوي",
-  "nameArt": "assets/name-v2.svg",
+  "nameArt": "assets/name-v3.svg",
   "allowDownload": false,
   "allowPageShare": true,
   "counter": "alshagawi",
@@ -24,7 +24,9 @@
    "light": true
   },
   "social": {
-   "youtube": "https://www.youtube.com/@Dr_Ameen_Alshagawi"
+   "youtube": "https://www.youtube.com/@Dr_Ameen_Alshagawi",
+   "tiktok": "https://www.tiktok.com/@ameen_alshagawi",
+   "telegram": "https://t.me/aldarar"
   },
   "categories": [
    "الدروس والمواعظ",
@@ -35,8 +37,8 @@
    "الرسائل العلمية",
    "مؤلفات مترجمة"
   ],
-  "appName": "المكتبة الرقمية - د. أمين الشقاوي",
-  "whatsappMsg": "السلام عليكم ورحمة الله، تواصلت معكم من المكتبة الرقمية لمؤلفات الدكتور أمين الشقاوي",
+  "appName": "المكتبة الرقمية - د. أمين بن عبدالله الشقاوي",
+  "whatsappMsg": "السلام عليكم ورحمة الله، تواصلت معكم من المكتبة الرقمية لمؤلفات الدكتور أمين بن عبدالله الشقاوي",
   "heroBooks": [
    "b01",
    "b25",
@@ -96,7 +98,8 @@
     "id": "PLyW4ufq-rbRtWfpEpLXIz3D5QTq_7Papd",
     "hide": true
    }
-  ]
+  ],
+  "shareDescription": "مكتبة رقمية تجمع مؤلفات الدكتور أمين بن عبدالله الشقاوي ومرئياته في الدروس والخطب والأسرة والتعريف بالإسلام، للقراءة والتصفح من أي جهاز."
  },
  "books": [
   {
