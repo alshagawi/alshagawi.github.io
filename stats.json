@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-22T05:09Z",
- "total": 113,
- "last28": 113,
+ "updated": "2026-12-22T06:05Z",
+ "total": 120,
+ "last28": 120,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 92
+   "count": 95
   },
   {
    "code": "LK",
@@ -29,6 +29,16 @@
    "count": 2
   },
   {
+   "code": "NZ",
+   "name": "New Zealand",
+   "count": 2
+  },
+  {
+   "code": "AE",
+   "name": "United Arab Emirates",
+   "count": 1
+  },
+  {
    "code": "CA",
    "name": "Canada",
    "count": 1
@@ -36,6 +46,11 @@
   {
    "code": "DE",
    "name": "Germany",
+   "count": 1
+  },
+  {
+   "code": "FR",
+   "name": "France",
    "count": 1
   },
   {
