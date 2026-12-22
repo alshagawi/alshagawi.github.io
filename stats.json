@@ -1,12 +1,17 @@
 {
- "updated": "2026-12-22T06:05Z",
- "total": 120,
- "last28": 120,
+ "updated": "2026-12-22T07:32Z",
+ "total": 138,
+ "last28": 138,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 95
+   "count": 101
+  },
+  {
+   "code": "LB",
+   "name": "Lebanon",
+   "count": 6
   },
   {
    "code": "LK",
@@ -29,8 +34,23 @@
    "count": 2
   },
   {
+   "code": "KW",
+   "name": "Kuwait",
+   "count": 2
+  },
+  {
+   "code": "MW",
+   "name": "Malawi",
+   "count": 2
+  },
+  {
    "code": "NZ",
    "name": "New Zealand",
+   "count": 2
+  },
+  {
+   "code": "OM",
+   "name": "Oman",
    "count": 2
   },
   {
