@@ -14,7 +14,7 @@
   {
    "id": "PLKm7BfVQcFOQ",
    "title": "شرح الأحاديث النبوية",
-   "count": 13
+   "count": 14
   },
   {
    "id": "PLZcu1t4M49JY",
@@ -64,6 +64,19 @@
  ],
  "videos": [
   {
+   "yt": "b58KOhC6YM0",
+   "title": "شرح حديث كن في الدنيا كأنك غريب للشيخ د. أمين بن عبد الله الشقاوي",
+   "date": "2026-12-26",
+   "dur": 117,
+   "short": false,
+   "lists": [
+    "PLKm7BfVQcFOQ"
+   ],
+   "pos": {
+    "PLKm7BfVQcFOQ": 0
+   }
+  },
+  {
    "yt": "SBw0dI1STmo",
    "title": "وقفات مع حديث # ما ملأ آدمي وعاءً شرًّا من بطنٍ#",
    "date": "2026-12-15",
@@ -73,7 +86,7 @@
     "PLKm7BfVQcFOQ"
    ],
    "pos": {
-    "PLKm7BfVQcFOQ": 0
+    "PLKm7BfVQcFOQ": 1
    }
   },
   {
@@ -164,7 +177,7 @@
     "PLKm7BfVQcFOQ"
    ],
    "pos": {
-    "PLKm7BfVQcFOQ": 1
+    "PLKm7BfVQcFOQ": 2
    }
   },
   {
@@ -619,7 +632,7 @@
     "PLKm7BfVQcFOQ"
    ],
    "pos": {
-    "PLKm7BfVQcFOQ": 2
+    "PLKm7BfVQcFOQ": 3
    }
   },
   {
@@ -970,7 +983,7 @@
     "PLKm7BfVQcFOQ"
    ],
    "pos": {
-    "PLKm7BfVQcFOQ": 3
+    "PLKm7BfVQcFOQ": 4
    }
   },
   {
@@ -1035,7 +1048,7 @@
     "PLKm7BfVQcFOQ"
    ],
    "pos": {
-    "PLKm7BfVQcFOQ": 4
+    "PLKm7BfVQcFOQ": 5
    }
   },
   {
@@ -1074,7 +1087,7 @@
     "PLKm7BfVQcFOQ"
    ],
    "pos": {
-    "PLKm7BfVQcFOQ": 5
+    "PLKm7BfVQcFOQ": 6
    }
   },
   {
@@ -1087,7 +1100,7 @@
     "PLKm7BfVQcFOQ"
    ],
    "pos": {
-    "PLKm7BfVQcFOQ": 6
+    "PLKm7BfVQcFOQ": 7
    }
   },
   {
@@ -1295,7 +1308,7 @@
     "PLKm7BfVQcFOQ"
    ],
    "pos": {
-    "PLKm7BfVQcFOQ": 7
+    "PLKm7BfVQcFOQ": 8
    }
   },
   {
@@ -1763,7 +1776,7 @@
     "PLKm7BfVQcFOQ"
    ],
    "pos": {
-    "PLKm7BfVQcFOQ": 8
+    "PLKm7BfVQcFOQ": 9
    }
   },
   {
@@ -1776,7 +1789,7 @@
     "PLKm7BfVQcFOQ"
    ],
    "pos": {
-    "PLKm7BfVQcFOQ": 9
+    "PLKm7BfVQcFOQ": 10
    }
   },
   {
@@ -1789,7 +1802,7 @@
     "PLKm7BfVQcFOQ"
    ],
    "pos": {
-    "PLKm7BfVQcFOQ": 10
+    "PLKm7BfVQcFOQ": 11
    }
   },
   {
@@ -1854,7 +1867,7 @@
     "PLKm7BfVQcFOQ"
    ],
    "pos": {
-    "PLKm7BfVQcFOQ": 11
+    "PLKm7BfVQcFOQ": 12
    }
   },
   {
@@ -3440,7 +3453,7 @@
     "PLKm7BfVQcFOQ"
    ],
    "pos": {
-    "PLKm7BfVQcFOQ": 12
+    "PLKm7BfVQcFOQ": 13
    }
   },
   {
@@ -3535,5 +3548,5 @@
    }
   }
  ],
- "updated": "2026-12-21T13:42Z"
+ "updated": "2026-12-26T13:26Z"
 }
