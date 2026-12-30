@@ -958,3 +958,17 @@ body.cat-view .stats-wrap{margin-top:0}
   .home .stats-card:has(#stCountryBox[hidden]) .st-v2 .st-big b{font-size:36px}
   .home .stats-card:has(#stCountryBox[hidden]) .st-big b{font-size:36px}
 }
+/* v47: حسابات الدكتور في التذييل — أيقونة ثابتة + نص بجانبها بلا تداخل، والصفوف بعرض واحد فتصطف الأيقونات عمودياً */
+.foot-soc ul{display:flex;flex-direction:column;gap:12px}
+.foot-soc li{display:block}
+.fs-a{display:grid;grid-template-columns:34px minmax(0,1fr);align-items:center;gap:12px;width:100%;max-width:260px;text-align:start}
+.fs-a .s-t{min-width:0;align-items:flex-start}
+.fs-a b,.fs-a small{display:block;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fs-a small{direction:ltr;unicode-bidi:isolate}
+@media (max-width:520px){
+  .foot-soc ul{align-items:center}
+  .foot-soc li{width:min(250px,100%)}
+  .fs-a{max-width:none;gap:14px}
+  .fs-a svg{width:40px;height:40px;padding:10px;border-radius:12px}
+  .fs-a{grid-template-columns:40px minmax(0,1fr)}
+}
