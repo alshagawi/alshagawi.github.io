@@ -16,11 +16,11 @@
   "preparedDate": "2026-12-13",
   "newDays": 45,
   "theme": {
-   "primary": "#1F82BF",
-   "accent": "#91C9EB",
-   "bg": "#E5F3FC",
-   "ink": "#0E4A6E",
-   "highlight": "#1F82BF",
+   "primary": "#6B4F36",
+   "accent": "#C9A97A",
+   "bg": "#FAF6EF",
+   "ink": "#33261A",
+   "highlight": "#6B4F36",
    "light": true
   },
   "social": {
