@@ -777,7 +777,7 @@
       const arabOnly = !!site.statsArabOnly; // v45: لوحة الزوار تعرض الدول العربية فقط (النسب بين العرب)
       const list = (st && Array.isArray(st.countries) ? st.countries : []).filter((c) => c && c.code && c.count > 0 && (!arabOnly || ARAB.has(String(c.code).toUpperCase())));
       if (arabOnly) { const sub = document.querySelector("#stCountryBox .st-sub"); if (sub) sub.hidden = true; }
-      if (!list.length) return;
+      if (!list.length || site.hideCountries) return; // v47: site.hideCountries يخفي الدول عن العامة (البيانات تبقى في stats.json)
       let names; try { names = new Intl.DisplayNames(["ar"], { type: "region" }); } catch (e) {}
       const sum = list.reduce((a, c) => a + c.count, 0);
       $("stCountries").textContent = en(list.length); $("stCountries").nextElementSibling.textContent = plural(list.length, "country") + (arabOnly ? " عربية" : ""); if (!site.hideCountryCount) $("stCountriesChip").hidden = false;
