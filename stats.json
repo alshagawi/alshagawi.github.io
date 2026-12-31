@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T09:06Z",
- "total": 304,
- "last28": 304,
+ "updated": "2026-12-31T13:18Z",
+ "total": 305,
+ "last28": 305,
  "countries": [
   {
    "code": "SA",
@@ -24,13 +24,13 @@
    "count": 7
   },
   {
-   "code": "EG",
-   "name": "Egypt",
-   "count": 5
-  },
-  {
    "code": "KW",
    "name": "Kuwait",
+   "count": 6
+  },
+  {
+   "code": "EG",
+   "name": "Egypt",
    "count": 5
   },
   {
